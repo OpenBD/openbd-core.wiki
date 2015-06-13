@@ -1,5 +1,9 @@
 An informal Journal to detail some of updates going on at OpenBD.  All of the releases here are available in the nightly build.
 
+#### Week of the 1st June 2015
+
+* Investigation continues on the integration of Websockets into OpenBD. There is no universal "clean" Servlet based solution for this yet, with many of the JEE engines providing their own stack.  Working with the javax-websocket interface to see if we can weave a solution that works across all application servers.  Forked the main branch to do some testing.
+
 #### Week of the 25th May 2015
 
 * New functionality added <cfcontent remote=""> that enables you to proxy remote content from URL's and Amazon S3.  Very handy for sites that need to provide extra control or security over resources that they don't wish to expose the true endpoint too. http://openbd.org/manual/?/tag/CFCONTENT

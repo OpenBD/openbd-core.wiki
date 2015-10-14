@@ -1,5 +1,11 @@
 An informal Journal to detail some of updates going on at OpenBD.  All of the releases here are available in the nightly build.
 
+#### Week of the 12th October 2015
+
+* Mongo 3.x driver updated
+* Fixed AWS AmazonS3List()
+* WebSockets movement happening again now Jetty 9 has been resolved.
+
 #### Week of the 1st June 2015
 
 * Investigation continues on the integration of Websockets into OpenBD. There is no universal "clean" Servlet based solution for this yet, with many of the JEE engines providing their own stack.  Working with the javax-websocket interface to see if we can weave a solution that works across all application servers.  Forked the main branch to do some testing.

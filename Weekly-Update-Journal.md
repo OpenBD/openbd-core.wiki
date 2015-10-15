@@ -2,6 +2,7 @@ An informal Journal to detail some of updates going on at OpenBD.  All of the re
 
 #### Week of the 12th October 2015
 
+* Build moved to Java 8
 * Mongo 3.x driver updated
 * Fixed AWS AmazonS3List()
 * WebSockets movement happening again now Jetty 9 has been resolved.
